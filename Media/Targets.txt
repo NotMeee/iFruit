@@ -1,0 +1,104 @@
+amg|v|Mercedes Benz AMG GT sports car|奔驰 AMG GT|双门跑车|4.0T V8|后驱|148000|长车头给前中置引擎腾出了位置。看一眼竖条格栅，今晚的主角已经到了。
+continental|v|1960s Lincoln Continental convertible car|林肯 Continental|经典敞篷|V8|后驱|86000|六十年代的美式巡航车，后排车门向后开启。给它留个宽敞的停车位。
+911|v|Porsche 911 Carrera|保时捷 911|双门跑车|水平对置六缸|后置后驱|162000|圆灯、弧形车顶和后置引擎构成了它延续半个多世纪的轮廓。
+taycan|v|Porsche Taycan|保时捷 Taycan|纯电轿跑|纯电|后驱 / 四驱|116000|前翼子板上方的隆起和低矮前舱让人一眼就能看到跑车血统。
+cayenne|v|Porsche Cayenne SUV|保时捷 Cayenne|运动 SUV|燃油 / 混动|四驱|97000|跑车家族的长途选手。行李厢里装得下一个周末的露营装备。
+mustang|v|Ford Mustang GT muscle car|福特 Mustang|肌肉跑车|5.0L V8|后驱|56000|长车头、短车尾，尾灯分为三段。一声轰鸣就能让整条街回头。
+f150|v|Ford F-150 pickup truck|福特 F-150|全尺寸皮卡|燃油 / 混动|后驱 / 四驱|64000|货箱里可能是一整套重型工具，也可能只是两把沙滩椅。
+camaro|v|Chevrolet Camaro|雪佛兰 Camaro|肌肉跑车|多种排量|后驱|54000|低车顶和高腰线让侧窗显得很窄，轮拱却一点都不低调。
+corvette|v|Chevrolet Corvette sports car|雪佛兰 Corvette|美式跑车|V8|后驱为主|92000|从长车头到中置引擎，几代车型都保留了向赛道出发的姿态。
+charger|v|Dodge Charger sedan|道奇 Charger|运动轿车|V6 / V8|后驱 / 四驱|49000|宽阔前脸和方正的车身把肌肉车的线条带进了四门轿车。
+challenger|v|Dodge Challenger coupe|道奇 Challenger|肌肉跑车|V6 / V8|后驱为主|58000|横贯车头的深色格栅，藏着两对很难认错的圆灯。
+wrangler|v|Jeep Wrangler off road vehicle|Jeep 牧马人|硬派越野|燃油 / 混动|四驱|69000|竖条格栅、外露铰链和方正车身都保留了越野车的独特轮廓。
+gwagon|v|Mercedes Benz G Class G Wagon|奔驰 G 级|硬派越野|多版本动力|四驱|192000|平直的风挡和车尾外挂备胎，让它在一片流线形车身里格外显眼。
+cclass|v|Mercedes Benz C Class sedan|奔驰 C 级|中型轿车|燃油 / 混动|后驱 / 四驱|46000|看侧面向后延伸的腰线，以及车尾逐渐收窄的灯组。
+sclass|v|Mercedes Benz S Class sedan|奔驰 S 级|大型轿车|燃油 / 混动|后驱 / 四驱|134000|修长的后门通常意味着后排乘客比司机更在意舒适度。
+bmw3|v|BMW 3 series sedan|宝马 3 系|运动轿车|燃油|后驱 / 四驱|47000|从双肾格栅到后侧窗末端的小折角，细节里都藏着家族特征。
+bmwm|v|BMW M4 performance coupe|宝马 M4|高性能轿跑|3.0T 直六|后驱 / 四驱|95000|宽轮眉包裹着大尺寸车轮，车尾四出的排气管是另一条线索。
+bmwx|v|BMW X5 SUV|宝马 X5|运动 SUV|燃油 / 混动|四驱为主|84000|较长的发动机舱和高耸的肩线，让大车也有向前冲的姿态。
+r8|v|Audi R8 supercar|奥迪 R8|中置跑车|V8 / V10|后驱 / 四驱|174000|车门后方的侧刃把气流引向发动机舱，是这台车的视觉签名。
+a4|v|Audi A4 sedan|奥迪 A4|中型轿车|燃油|前驱 / 四驱|41000|利落的车灯与大面积中网相接，形成很有辨识度的车头。
+tt|v|Audi TT coupe|奥迪 TT|小型跑车|涡轮增压|前驱 / 四驱|52000|圆弧一直从前挡风玻璃延伸到车尾，轮拱也在重复相似的几何形状。
+lamborghini|v|Lamborghini Huracan supercar|兰博基尼 Huracán|超级跑车|5.2L V10|后驱 / 四驱|257000|楔形车身贴近地面，进气口和灯带里可以找到反复出现的 Y 形线条。
+ferrari|v|Ferrari 458 Italia sports car|法拉利 458 Italia|中置跑车|4.5L V8|后驱|232000|向上延伸的大灯与车尾居中的三出排气，是认出这台车的好线索。
+bentley|v|Bentley Continental GT coupe|宾利欧陆 GT|豪华轿跑|多版本动力|四驱|225000|大面积网格中网、厚实的后轮拱和溜背车顶都在强调长途巡航的身份。
+alfa|v|Alfa Romeo 4C car|阿尔法·罗密欧 4C|轻量跑车|1.75T 直四|后驱|72000|三角形格栅嵌在低矮车头中央，轻量化的碳纤维车体是它的看家本领。
+tesla3|v|Tesla Model 3 electric sedan|特斯拉 Model 3|纯电轿车|纯电|后驱 / 四驱|41000|封闭式车头和大面积玻璃车顶是主要特征。它的坐姿比 Model Y 更低。
+teslay|v|Tesla Model Y electric crossover SUV|特斯拉 Model Y|纯电 SUV|纯电|后驱 / 四驱|46000|车顶向后缓缓下滑，掀背式尾门下是宽敞的行李空间。
+teslax|v|Tesla Model X SUV|特斯拉 Model X|纯电 SUV|纯电|四驱|91000|后车门可以向上折起，打开时像展开的双翼。
+mini|v|Mini Cooper hatchback|MINI Cooper|小型掀背|燃油 / 纯电|前驱|31000|短前悬与圆灯把车轮推到了车身四角，适合在狭窄街巷穿行。
+golf|v|Volkswagen Golf hatchback car|大众 高尔夫|紧凑掀背|多版本动力|前驱为主|29000|宽厚的后车顶支柱是多代车型沿用的设计，看尾部侧面更容易认出。
+beetle|v|Volkswagen Beetle classic car|大众 甲壳虫|复古小车|燃油|视年代而定|24000|拱形车顶和圆鼓鼓的翼子板让它拥有一个贴切的名字。
+busvw|v|Volkswagen camper van Kombi|大众 经典巴士|复古厢式车|燃油|后驱|48000|双色涂装配上圆头灯，仿佛下一站永远是海滩。
+gtr|v|Nissan GT-R R35|日产 GT-R|性能跑车|3.8T V6|四驱|128000|四个圆形尾灯亮起时，很多人已经能在夜色里喊出它的名字。
+zcar|v|Nissan 350Z sports car|日产 350Z|双门跑车|3.5L V6|后驱|32000|从车顶延伸到尾门的一条弧线，勾出了短而紧凑的两座车身。
+supra|v|Toyota Supra sports car|丰田 Supra|双门跑车|多版本动力|后驱|65000|驾驶舱靠后，车头很长。直列六缸版本在车迷里颇受欢迎。
+camry|v|Toyota Camry sedan|丰田 凯美瑞|中型轿车|燃油 / 混动|前驱为主|32000|在繁忙的路口多待一会儿，说不定就能遇到好几代同堂。
+corolla|v|Toyota Corolla sedan|丰田 卡罗拉|紧凑轿车|燃油 / 混动|前驱为主|23000|这款家用车在许多国家都能见到，各地的前脸和尾灯略有不同。
+prius|v|Toyota Prius hybrid hatchback|丰田 普锐斯|混动掀背|混动|前驱为主|33000|车顶在座舱上方达到高点，随后向车尾收束，尽量减小风阻。
+rav4|v|Toyota RAV4 SUV|丰田 RAV4|紧凑 SUV|燃油 / 混动|前驱 / 四驱|35000|高离地间隙与实用的尾门，适合周五下班直接奔向山里。
+landcruiser|v|Toyota Land Cruiser SUV|丰田 兰德酷路泽|硬派越野|多版本动力|四驱|92000|宽阔的车头和厚重的车身来自长途穿越的设计需求。
+civic|v|Honda Civic car|本田 思域|紧凑轿车|燃油 / 混动|前驱|26000|这条车系有掀背、轿车和高性能版本，尾部轮廓是区分它们的线索。
+accord|v|Honda Accord sedan|本田 雅阁|中型轿车|燃油 / 混动|前驱|32000|平直的车身线条与舒展的轴距，让它成了常见的城市通勤搭档。
+crv|v|Honda CR-V SUV|本田 CR-V|紧凑 SUV|燃油 / 混动|前驱 / 四驱|35000|后窗两侧向上延伸的尾灯，在许多代车型上都能找到。
+miata|v|Mazda MX-5 Miata convertible|马自达 MX-5|双座敞篷|自然吸气|后驱|34000|低矮车身藏着两张座椅，放下车顶就能抬头看到整片天空。
+defender|v|Land Rover Defender 4x4|路虎 卫士|硬派越野|多版本动力|四驱|84000|方正造型与短前后悬，有助于车轮跨过陡坡。
+range|v|Range Rover SUV|路虎 揽胜|豪华 SUV|燃油 / 混动|四驱|146000|平直的车顶和深色车柱连成一线，让车顶看上去悬浮在窗户上方。
+bydhan|v|BYD Han electric sedan|比亚迪 汉|中大型轿车|纯电 / 插混|前驱 / 四驱|35000|细长的头灯与低矮的车头连在一起，贯穿式尾灯在夜晚很显眼。
+xiaomi|v|Xiaomi SU7 sports sedan electric car|小米 SU7|纯电轿跑|纯电|后驱 / 四驱|38000|水滴状前灯和圆环形尾灯呼应，车顶线条一直滑向车尾。
+nio|v|NIO ET5 electric sedan|蔚来 ET5|纯电轿车|双电机|四驱|42000|车顶前沿的传感器凸起与分体式灯组，给这台车留下了鲜明的轮廓。
+sedan|V|ordinary sedan passenger car|轿车|乘用车|—|—|24000|试着对准车尾的车系标识再扫一次，画面里只保留一辆车。
+sport|V|exotic sports coupe supercar|跑车|高性能载具|—|—|110000|低车顶、宽轮距和流线轮廓，都是跑车常见的视觉线索。
+suv|V|sport utility vehicle SUV|SUV|多用途车|—|—|42000|留意尾门角度和后侧窗的轮廓，不同车系往往在这里露出区别。
+truck|V|semi trailer cargo truck|重型卡车|货运载具|—|—|84000|宽大的后视镜和高驾驶室有助于驾驶员观察车身两侧。
+pickup|V|pickup truck|皮卡|轻型货车|—|—|46000|独立的开放式货箱是辨认皮卡最直接的线索。
+van|V|minivan cargo van|厢式车|多用途车|—|—|27000|近乎垂直的尾门把空间留给了最后一排座椅或大件行李。
+bus|V|city bus|巴士|公共交通|—|—|96000|找一找挡风玻璃上方的线路牌，它记录着这辆车下一段旅程。
+motorcycle|V|motorbike motorcycle|摩托车|双轮载具|—|—|12800|从车把高度和脚踏位置可以分辨一辆车更倾向于巡航还是赛道。
+bicycle|V|bicycle|自行车|双轮载具|—|—|680|两只轮子就能解锁汽车到不了的小巷。
+boat|V|boat ship yacht|船艇|水上载具|—|—|96000|停泊时观察水线附近的涂装，水下部分常用防污漆保护。
+plane|V|airplane aircraft|飞机|飞行载具|—|—|960000|从机翼的位置和发动机数量入手，能把许多相似的飞机区分开。
+train|V|passenger railway train locomotive|列车|轨道交通|—|—|380000|车头灯、车窗和涂装是不同线路留给城市的签名。
+car|V|car automobile|汽车|道路载具|—|—|28000|车系特征还不够清楚。靠近一些，让整车和车标同时入镜。
+empire|p|Empire State Building New York City|帝国大厦|美国 · 纽约|1931 年|装饰艺术|0|大楼的尖顶曾被设想用作飞艇停靠点。今天，塔顶灯光会随节日和纪念日改变颜色。
+liberty|p|Statue of Liberty New York|自由女神像|美国 · 纽约|1886 年|纪念雕塑|0|现在看到的蓝绿色来自铜表面自然形成的铜锈。雕像刚落成时更接近一枚铜币的颜色。
+goldengate|p|Golden Gate Bridge San Francisco|金门大桥|美国 · 旧金山|1937 年|悬索桥|0|标志性的国际橙涂装，在海湾的雾气中也相当醒目。
+eiffel|p|Eiffel Tower Paris France|埃菲尔铁塔|法国 · 巴黎|1889 年|铁塔|0|铁塔为世界博览会而建。天气炎热时，金属结构受热膨胀，塔身也会稍稍长高。
+louvre|p|Louvre glass pyramid Paris|卢浮宫金字塔|法国 · 巴黎|1989 年|博物馆|0|玻璃与金属拼成了这座入口，白天的自然光能透进地下大厅。
+bigben|p|Big Ben clock tower London|伊丽莎白塔|英国 · 伦敦|1859 年|钟楼|0|人们常说的大本钟，原本指的是钟楼里那口负责整点报时的大钟。
+towerbridge|p|Tower Bridge London|伦敦塔桥|英国 · 伦敦|1894 年|开启桥|0|高大的船只驶近时，两座桥塔之间的桥面可以向上抬起。
+colosseum|p|Colosseum ancient Rome Italy|罗马斗兽场|意大利 · 罗马|公元 80 年|圆形剧场|0|环形看台下曾经是复杂的通道和升降设施，承担着演出后台的任务。
+sydney|p|Sydney Opera House Australia|悉尼歌剧院|澳大利亚 · 悉尼|1973 年|表演艺术|0|像风帆的白色屋顶由同一个球面上的不同切片构成。
+pyramid|p|Pyramids of Giza Egypt|吉萨金字塔群|埃及 · 吉萨|古王国时期|古代遗迹|0|退到足够远的位置，可以看到三座主要金字塔沿沙漠边缘依次排列。
+taj|p|Taj Mahal Agra India|泰姬陵|印度 · 阿格拉|17 世纪|陵墓|0|白色大理石会随日照呈现不同色调。中轴上的水池也把整座建筑框进了倒影。
+fuji|p|Mount Fuji Japan|富士山|日本 · 本州|3776 米|火山|0|山顶的积雪会随季节改变。冬季空气通透时，从远处也可能看到它的轮廓。
+tokyotower|p|Tokyo Tower Japan|东京塔|日本 · 东京|1958 年|广播塔|0|白色与橙红色相间的涂装让飞机更容易发现这座塔。
+wall|p|Great Wall of China mountains|长城|中国 · 多省区|多个朝代|防御工事|0|沿山势起伏的墙体、关隘和烽火台共同构成了这套古代防御体系。
+forbidden|p|Forbidden City palace Beijing|故宫|中国 · 北京|1420 年|宫殿建筑|0|沿中轴线行走，庭院与大殿交替出现。仔细看看屋脊上排成一列的小兽。
+heaven|p|Temple of Heaven Beijing China|天坛祈年殿|中国 · 北京|明清时期|祭祀建筑|0|三层蓝瓦圆顶层层收拢，脚下则是三层圆形石台。
+pearl|p|Oriental Pearl TV Tower Shanghai skyline|东方明珠|中国 · 上海|1994 年|广播塔|0|大小球体串在浦东天际线上。隔江从外滩望过去，轮廓尤其分明。
+shanghai|p|Shanghai Tower twisting skyscraper|上海中心大厦|中国 · 上海|632 米|摩天大楼|0|外立面向上旋转，独特的造型也有助于减轻高空风荷载。
+canton|p|Canton Tower Guangzhou China|广州塔|中国 · 广州|600 米|广播塔|0|两组错开角度的椭圆之间连接着钢柱，在中间收出一道纤细的腰线。
+taipei|p|Taipei 101 tower Taiwan|台北 101|中国 · 台北|508 米|摩天大楼|0|一节节向上延伸的外形像竹子。楼内的大型阻尼器帮助减轻强风带来的摇摆。
+burj|p|Burj Khalifa tower Dubai|哈利法塔|阿联酋 · 迪拜|828 米|摩天大楼|0|螺旋上升的退台让高空的风难以形成规则涡流。
+bridge|P|large bridge over water|桥梁|城市观察|—|交通建筑|0|看一看桥面上方的线条。弧形承重结构、笔直的斜拉索和下垂的主缆分别指向不同的桥型。
+temple|P|traditional asian temple pagoda|古建楼阁|城市观察|—|传统建筑|0|沿屋檐看过去，找找梁柱连接处层层叠起的木构件。
+statue|P|public sculpture monument statue|公共雕塑|街头奇闻|—|公共艺术|0|绕到作品另一侧看看，基座上的铭牌常常藏着作者和创作年代。
+mural|P|graffiti street art mural wall|街头壁画|街头奇闻|—|公共艺术|0|退到街道对面，让路灯、窗户和墙面的图案拼进同一个画框。
+church|P|cathedral church|教堂|城市观察|—|宗教建筑|0|观察门窗的弧线和塔尖，再抬头看看外墙有没有彩色玻璃。
+ferris|P|amusement park ferris wheel|摩天轮|街头奇闻|—|游乐设施|0|等一座座轿厢经过最高点，你就拥有了一把观察城市高度的尺子。
+beach|P|ocean beach coastline|海岸线|自然景观|—|海岸|0|沿潮水留下的线条观察沙滩，下一波海浪会把这幅地图重新画一遍。
+mountain|P|mountain range landscape|山岭|自然景观|—|山地|0|远山比近山更偏蓝，层叠的山脊正好能看出空气透视的效果。
+skyline|P|city skyline skyscrapers downtown|城市天际线|城市观察|—|建筑群|0|先找最高的屋顶，再看附近塔楼的间距。天际线是每座城市独有的轮廓。
+lighthouse|P|nautical lighthouse|灯塔|城市观察|—|航标|0|看灯光闪动的间隔，许多灯塔都有自己的闪光节奏。
+building|P|exterior building architecture street facade|街区建筑|城市观察|—|建筑外观|0|留意窗框、门廊和墙面的材质。这些细节经常比建筑的高度更能说明它的年代。
+fountain|P|public water fountain plaza|喷泉广场|街头奇闻|—|水景|0|逆光看喷泉，水雾偶尔会在视野边缘显出彩虹。
+indoor|x|indoor room office furniture|室内
+people|x|portrait of a person or a group of people|人物
+animal|x|an animal cat dog pet|动物
+food|x|food drinks meal on a table|食物
+desk|x|computer laptop smartphone screen|屏幕
+paper|x|text document paper|文字
+plants|x|leaves trees flowers|植物
+empty|x|a blank blurry dark image|空白
+thing|x|a close up of a small household object|物件

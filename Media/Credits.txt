@@ -1,0 +1,21 @@
+端侧视觉模型
+TinyCLIP, ViT-39M/16 Text-19M, YFCC-15M. Image encoder and precomputed embeddings converted to Core ML. Wu et al., TinyCLIP, ICCV 2023.
+https://github.com/microsoft/Cream/tree/main/TinyCLIP
+
+MIT License
+Copyright (c) Microsoft Corporation.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+示例摄影素材
+Pexels License · https://www.pexels.com/license/
+以下示例均经裁剪、调色或合成。
+StreetCoast.jpg · 跑车 https://www.pexels.com/photo/3729464/
+StreetCoast.jpg · 路面与 Classic.jpg · 敞篷车 https://www.pexels.com/photo/3156482/
+Sky.jpg · 天际线 https://www.pexels.com/photo/466685/
+
+本应用为独立作品。车辆商标、名称归各自权利人所有，资料仅供趣味识别参考。

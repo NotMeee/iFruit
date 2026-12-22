@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.wav binary
+*.mp4 binary
+*.bin binary
+*.mlmodel binary
+*.pbxproj linguist-generated=true
+*.xcscheme linguist-generated=true
+Media/Street.mlpackage/** linguist-vendored=true

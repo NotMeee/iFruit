@@ -1,0 +1,19 @@
+聊天、图库与壁纸 / Chats, gallery and wallpaper
+
+所有示例联系人和社交账号均为虚构。开源版联系人和账户使用绘制的头像。图片仅作配图，与虚构角色、发言、地点没有真实关联。
+Demo contacts and accounts are fictional. Profile pictures are illustrations. Photos do not imply endorsement or identify the people in these stories.
+
+Unsplash License · https://unsplash.com/license
+
+coast.jpg  https://images.unsplash.com/photo-1507525428034-b723cf961d3e
+dusk.jpg   https://images.unsplash.com/photo-1473116763249-2faaef81ccda
+wave.jpg   https://images.unsplash.com/photo-1502680390469-be75c86b636f
+car.jpg    https://images.unsplash.com/photo-1503376780353-7e6692767b70
+cup.jpg    https://images.unsplash.com/photo-1442512595331-e89e73853f31
+cat.jpg    https://images.unsplash.com/photo-1573865526739-10659fec78a5
+pizza.jpg  https://images.unsplash.com/photo-1574071318508-1cdbab80d002
+night.jpg  https://images.unsplash.com/photo-1506157786151-b8491531f063
+palms.jpg  https://images.unsplash.com/photo-1515896769750-31548aa180ed
+boat.jpg   https://images.unsplash.com/photo-1544551763-46a013bb70d5
+dog.jpg    https://images.unsplash.com/photo-1552053831-71594a27632d
+bike.jpg   https://images.unsplash.com/photo-1558981806-ec527fa84c39
